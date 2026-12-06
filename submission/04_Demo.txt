@@ -1,0 +1,4 @@
+URL: https://kbtu-story-snapshot.lovable.app
+Commit: v1.0
+Test credentials: not required
+Known limitations: InfinityFree deployment not completed; published-site manual testing, photograph permissions and full AI transcripts not verified.
