@@ -2,7 +2,7 @@
   "student_id": "24B031699",
   "full_name": "Dilnaz Beisenova",
   "group": "Thu, 14 - 17",
-  "site_url": "",
+  "site_url": "https://kbtu-story-snapshot.lovable.app",
   "repo_url": "https://github.com/beisen-dilnaz/tsis01-24B031699",
   "release_tag": "v1.0",
   "vibe_platform": "Bolt.new",
@@ -10,7 +10,8 @@
   "languages": ["kk", "ru", "en"],
   "has_auth": false,
   "known_limitations": [
-    "Publishing permission for the student-supplied group photographs should be confirmed before public release.",
-    "site_url and vibe_project_url remain blank until the relevant URLs are available."
+    "Final version developed using Lovable.",
+    "InfinityFree deployment not completed.",
+    "Full manual testing and AI evidence not verified."
   ]
 }
