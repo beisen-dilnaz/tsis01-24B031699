@@ -1,0 +1,16 @@
+flowchart TD
+    Route["src/routes/index.tsx"] --> Portfolio["Portfolio"]
+    Root["src/routes/__root.tsx"] --> Route
+    Portfolio --> Provider["LanguageProvider"]
+    Provider --> Content["Typed EN / RU / KK content"]
+    Provider --> Storage["Browser local storage"]
+    Provider --> HtmlLang["document.documentElement.lang"]
+    Portfolio --> Header["Header and responsive navigation"]
+    Portfolio --> Sections["Eight semantic sections"]
+    Portfolio --> Footer["Footer"]
+    Sections --> Reveal["Reduced-motion-aware Reveal"]
+    Sections --> Photos["portfolio-photos configuration"]
+    Header --> Controls["Language buttons and mobile menu"]
+    Sections --> GitHub["External GitHub link"]
+    Tests["Vitest + Testing Library"] -.-> Portfolio
+    Browser["Playwright browser checks"] -.-> Route

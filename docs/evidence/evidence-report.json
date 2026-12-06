@@ -1,0 +1,39 @@
+{
+  "images": [
+    {
+      "alt": "Students in graduation gowns at a KBTU ceremony",
+      "src": "http://localhost:8080/__l5e/assets-v1/7bdfce52-6f7c-4c19-a6cb-1b4ca7c47093/kbtu.webp",
+      "loaded": true,
+      "width": 1320,
+      "height": 1590
+    },
+    {
+      "alt": "Bookshelves and book displays inside a bookstore",
+      "src": "http://localhost:8080/__l5e/assets-v1/3fc05734-1fd8-408d-a7ae-2f5977d4c714/reading-bookstore.webp",
+      "loaded": true,
+      "width": 900,
+      "height": 1600
+    },
+    {
+      "alt": "A student group beside a mountain lake",
+      "src": "http://localhost:8080/__l5e/assets-v1/a7001c21-3872-40d8-95cf-938db814c5ce/hiking.webp",
+      "loaded": true,
+      "width": 960,
+      "height": 816
+    },
+    {
+      "alt": "A student group gathered at a KBTU welcome event",
+      "src": "http://localhost:8080/__l5e/assets-v1/70163c4d-fda2-4239-bd7b-4237585f2b09/volunteering.webp",
+      "loaded": true,
+      "width": 1280,
+      "height": 960
+    }
+  ],
+  "focus": {
+    "first_tab_target": "#main-content",
+    "skip_link_visible": true,
+    "skip_link_y": 16
+  },
+  "errors": [],
+  "mobile_scroll_width": 375
+}

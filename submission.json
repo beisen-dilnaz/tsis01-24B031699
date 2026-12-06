@@ -1,0 +1,16 @@
+{
+  "student_id": "24B031699",
+  "full_name": "Dilnaz Beisenova",
+  "group": "Thu, 14 - 17",
+  "site_url": "",
+  "repo_url": "https://github.com/beisen-dilnaz/tsis01-24B031699",
+  "release_tag": "v1.0",
+  "vibe_platform": "Bolt.new",
+  "vibe_project_url": "",
+  "languages": ["kk", "ru", "en"],
+  "has_auth": false,
+  "known_limitations": [
+    "Publishing permission for the student-supplied group photographs should be confirmed before public release.",
+    "site_url and vibe_project_url remain blank until the relevant URLs are available."
+  ]
+}

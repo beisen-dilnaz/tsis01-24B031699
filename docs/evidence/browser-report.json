@@ -1,0 +1,59 @@
+{
+  "console_errors": [],
+  "page_errors": [],
+  "failed_responses": [],
+  "desktop": {
+    "title": "Dilnaz Beisenova — Information Systems Portfolio",
+    "sections": [
+      {
+        "id": "intro",
+        "text": 486
+      },
+      {
+        "id": "education",
+        "text": 466
+      },
+      {
+        "id": "subjects",
+        "text": 809
+      },
+      {
+        "id": "activities",
+        "text": 450
+      },
+      {
+        "id": "projects",
+        "text": 753
+      },
+      {
+        "id": "plans",
+        "text": 553
+      },
+      {
+        "id": "contact",
+        "text": 178
+      },
+      {
+        "id": "privacy",
+        "text": 465
+      }
+    ],
+    "lang_buttons": [
+      "lang-en",
+      "lang-ru",
+      "lang-kk"
+    ],
+    "scroll_width": 1280,
+    "viewport_width": 1280,
+    "initial_lang": "en"
+  },
+  "language_switching": "EN, RU and KK changed content and document language immediately",
+  "persistence": "KK survived a full reload",
+  "projects_hash": "#projects",
+  "github_url": "https://github.com/beisen-dilnaz",
+  "mobile": {
+    "viewport_width": 375,
+    "scroll_width": 375,
+    "body_scroll_width": 375
+  }
+}

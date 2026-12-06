@@ -1,0 +1,31 @@
+id,type,parent,text,priority,iteration
+FR-01,functional,US-01,"Render exactly eight required main sections with the specified data-section identifiers and meaningful content.",high,1
+FR-02,functional,US-01,"Default to English and provide EN RU and KK language controls with the exact required test IDs.",high,2
+FR-03,functional,US-02,"Translate all visible content immediately without reloading the page.",high,2
+FR-04,functional,US-03,"Set the HTML language to en ru or kk and never use kz.",high,2
+FR-05,functional,US-04,"Persist and restore the selected language using local storage.",high,2
+FR-06,functional,US-05,"Provide accessible desktop navigation and a keyboard-operable mobile menu with data-testid menu.",high,1
+FR-07,functional,US-05,"Link navigation to all eight section anchors.",high,1
+FR-08,functional,US-06,"Provide the supplied GitHub HTTPS link and no invented contact details.",high,1
+FR-09,functional,US-01,"Present the supplied academic content without invented grades results or achievements.",high,1
+FR-10,functional,US-06,"Display supplied photographs with translated alternative text after files and permissions are available.",medium,2
+NFR-01,non-functional,US-01,"Use semantic HTML UTF-8 responsive viewport metadata and meaningful page metadata.",high,1
+NFR-02,non-functional,US-05,"Support keyboard operation visible focus accessible names and skip navigation.",high,1
+NFR-03,non-functional,US-05,"Avoid horizontal scrolling at 375px and support mobile tablet and desktop layouts.",high,1
+NFR-04,non-functional,US-01,"Use warm cream beige muted olive charcoal serif headings and sans-serif body text.",medium,1
+NFR-05,non-functional,US-05,"Respect reduced motion and keep animations subtle.",medium,2
+NFR-06,non-functional,US-06,"Use HTTPS external resources and avoid broken media.",high,1
+NFR-07,non-functional,US-06,"Require no authentication or backend and use no unnecessary tracking.",high,1
+NFR-08,non-functional,US-01,"Keep the project installable testable buildable and deployable with documented commands.",high,2
+AC-01,acceptance,US-01,"Exactly eight main sections exist with required identifiers and meaningful visible content.",high,1
+AC-02,acceptance,US-01,"First visit displays English content the student name and lang en.",high,2
+AC-03,acceptance,US-02,"RU updates all content and sets lang ru without reloading.",high,2
+AC-04,acceptance,US-03,"KK updates visible content and sets lang kk never kz.",high,2
+AC-05,acceptance,US-04,"A language selection is saved and restored on a later render.",high,2
+AC-06,acceptance,US-05,"The mobile menu exposes state opens and closes with Escape.",high,2
+AC-07,acceptance,US-05,"Navigation includes all eight section anchors and visible focus styles.",high,1
+AC-08,acceptance,US-06,"GitHub uses the supplied HTTPS URL and safe external-link attributes.",high,1
+AC-09,acceptance,US-06,"Privacy states academic purpose and data practices and no contact form collects data.",high,1
+AC-10,acceptance,US-06,"Every configured photograph has translated alternative text and a source.",medium,2
+AC-11,acceptance,US-06,"GymFlow technologies and both project contribution statements match the brief.",high,1
+AC-12,acceptance,US-03,"Kazakh-specific and Cyrillic characters render correctly in visible translations.",high,2

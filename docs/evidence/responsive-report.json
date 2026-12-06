@@ -1,0 +1,107 @@
+[
+  {
+    "width": 375,
+    "language": "en",
+    "scroll_width": 375,
+    "body_width": 375,
+    "sections": 8
+  },
+  {
+    "width": 375,
+    "language": "ru",
+    "scroll_width": 375,
+    "body_width": 375,
+    "sections": 8
+  },
+  {
+    "width": 375,
+    "language": "kk",
+    "scroll_width": 375,
+    "body_width": 375,
+    "sections": 8
+  },
+  {
+    "width": 390,
+    "language": "en",
+    "scroll_width": 390,
+    "body_width": 390,
+    "sections": 8
+  },
+  {
+    "width": 390,
+    "language": "ru",
+    "scroll_width": 390,
+    "body_width": 390,
+    "sections": 8
+  },
+  {
+    "width": 390,
+    "language": "kk",
+    "scroll_width": 390,
+    "body_width": 390,
+    "sections": 8
+  },
+  {
+    "width": 768,
+    "language": "en",
+    "scroll_width": 768,
+    "body_width": 768,
+    "sections": 8
+  },
+  {
+    "width": 768,
+    "language": "ru",
+    "scroll_width": 768,
+    "body_width": 768,
+    "sections": 8
+  },
+  {
+    "width": 768,
+    "language": "kk",
+    "scroll_width": 768,
+    "body_width": 768,
+    "sections": 8
+  },
+  {
+    "width": 1024,
+    "language": "en",
+    "scroll_width": 1024,
+    "body_width": 1024,
+    "sections": 8
+  },
+  {
+    "width": 1024,
+    "language": "ru",
+    "scroll_width": 1024,
+    "body_width": 1024,
+    "sections": 8
+  },
+  {
+    "width": 1024,
+    "language": "kk",
+    "scroll_width": 1024,
+    "body_width": 1024,
+    "sections": 8
+  },
+  {
+    "width": 1440,
+    "language": "en",
+    "scroll_width": 1440,
+    "body_width": 1440,
+    "sections": 8
+  },
+  {
+    "width": 1440,
+    "language": "ru",
+    "scroll_width": 1440,
+    "body_width": 1440,
+    "sections": 8
+  },
+  {
+    "width": 1440,
+    "language": "kk",
+    "scroll_width": 1440,
+    "body_width": 1440,
+    "sections": 8
+  }
+]
